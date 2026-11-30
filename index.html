@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -8,7 +7,7 @@
 
     <title>Hand Gesture Recognition</title>
     <link rel="stylesheet" href="src/style.css">
-    
+
 </head>
 
 <body>
@@ -19,13 +18,28 @@
     <video id="webcam" autoplay playsinline muted></video>
 
     <!-- Recognized gesture -->
-    <h2>Detected Gesture:</h2>
+    <!-- <h2>Detected Gesture:</h2>
     <p id="gesture-result">Waiting...</p>
 
-    <p id="confidence-result">Confidence: --</p>
+    <p id="confidence-result">Confidence: --</p> -->
+
+    <div class="results">
+
+        <div>
+            <h3>Detected Gesture</h3>
+            <p id="gesture-result">Waiting...</p>
+        </div>
+
+        <div>
+            <h3>Confidence</h3>
+            <p id="confidence-result">--</p>
+        </div>
+
+    </div>
 
     <!-- JavaScript -->
     <script type="module" src="/src/main.js"></script>
 
 </body>
+
 </html>

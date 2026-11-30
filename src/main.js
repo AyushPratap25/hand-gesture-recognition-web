@@ -60,7 +60,7 @@ function renderLoop() {
             gesture || "No gesture detected";
         // Display confidence result on the webpage
         document.getElementById("confidence-result").textContent = 
-            `Confidence: ${confidence}`;
+            `${confidence}`;
 
     }
 

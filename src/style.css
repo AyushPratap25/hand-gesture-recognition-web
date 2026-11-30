@@ -5,14 +5,45 @@ body {
 }
 
 video {
-    width: 640px;
+    width: 600px;
     max-width: 100%;
     background: black;
     border-radius: 50px;
 }
 
-/* #gesture-result {
-    font-size: 20px;
-    font-weight: bold;
-} */
 
+/* Results section */
+.results {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    margin-top: 6px;
+    text-align: center;
+}
+
+/* Result headings */
+.results h3 {
+    font-size: 14px;
+    margin-bottom: 2px;
+    font-weight:lighter;
+    color: #444444;
+}
+
+/* Gesture and confidence values */
+.results p {
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0;
+}
+
+#gesture-result {
+    color: darkblue;
+}
+
+/* Confidence specifically */
+#confidence-result {
+    font-size: 14px;
+    font-weight: 500;
+    color: green;
+}

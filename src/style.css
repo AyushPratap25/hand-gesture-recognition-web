@@ -1,0 +1,18 @@
+/* Basic page styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+video {
+    width: 640px;
+    max-width: 100%;
+    background: black;
+    border-radius: 50px;
+}
+
+/* #gesture-result {
+    font-size: 20px;
+    font-weight: bold;
+} */
+

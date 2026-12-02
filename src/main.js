@@ -12,7 +12,8 @@ const vision = await FilesetResolver.forVisionTasks(
 // Initialize Gesture Recognizer
 const gestureRecognizer = await GestureRecognizer.createFromOptions(vision, {
     baseOptions: {
-        modelAssetPath: "/models/gesture_recognizer.task", // Path to the trained model
+        // Model path relative to the Vite base URL
+        modelAssetPath: `${import.meta.env.BASE_URL}models/gesture_recognizer.task`, // Supports both local development and GitHub Pages deployment
         delegate: "GPU" // Use GPU for processing 
     },
     runningMode: "VIDEO", // Process continuous video frames 

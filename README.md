@@ -82,13 +82,9 @@ npm -v
 ### 2. Clone the repository
 
 ``` bash
-git clone <repository-url>
-cd web-gesture-detection
+git clone https://github.com/AyushPratap25/hand-gesture-recognition-web.git
+cd hand-gesture-recognition-web
 ```
-
-Replace `<repository-url>` with the URL of this GitHub repository. If
-your repository has a different name, use that directory name in the
-`cd` command.
 
 ### 3. Install dependencies
 
@@ -169,26 +165,14 @@ only**.
 
 The following settings are configured in `src/main.js`:
 
-  -----------------------------------------------------------------------------------
-  Setting                 Current value                       Description
-  ----------------------- ----------------------------------- -----------------------
-  `modelAssetPath`        `/models/gesture_recognizer.task`   Path to the gesture
-                                                              recognition model
+| Setting | Value | Description |
+|---|---|---|
+| `modelAssetPath` | `/models/gesture_recognizer.task` | Path to the gesture recognition model |
+| `delegate` | `GPU` | Requests GPU-based processing |
+| `runningMode` | `VIDEO` | Enables recognition on video frames |
+| `numHands` | `2` | Allows detection of up to two hands |
 
-  `delegate`              `GPU`                               Requests GPU-based
-                                                              processing
-
-  `runningMode`           `VIDEO`                             Enables recognition on
-                                                              video frames
-
-  `numHands`              `2`                                 Allows detection of up
-                                                              to two hands
-  -----------------------------------------------------------------------------------
-
-The WASM files are currently loaded from the MediaPipe Tasks Vision
-`1.2.3` CDN path. If you change the package version, make sure the CDN
-WASM version is compatible.
-
+The WASM files are loaded from the MediaPipe Tasks Vision `1.2.3` CDN path. If you change the package version, make sure the CDN WASM version is compatible.
 ## Production Build
 
 To create an optimised production build, run:

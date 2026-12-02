@@ -16,7 +16,18 @@
     <h1>Hand Gesture Recognition</h1>
 
     <!-- Webcam video -->
-    <video id="webcam" autoplay playsinline muted></video>
+    <!-- <video id="webcam" autoplay playsinline muted></video> -->
+
+    <!-- Webcam container -->
+    <div class="camera-container">
+
+        <!-- Displays the live webcam feed -->
+        <video id="webcam" autoplay playsinline muted></video>
+
+        <!-- Transparent canvas for drawing hand landmarks -->
+        <canvas id="output-canvas"></canvas>
+
+    </div>
 
     <!-- Display area for gesture prediction and confidence score -->
     <div class="results">

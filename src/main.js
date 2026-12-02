@@ -4,6 +4,9 @@ import {
     GestureRecognizer
 } from "@mediapipe/tasks-vision";
 
+// Import hand landmark visualization functions.
+import { updateHandLandmarks } from "./utils/handLandmarks.js";
+
 // Load MediaPipe WASM files required for vision processing 
 const vision = await FilesetResolver.forVisionTasks(
     "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.2.3/wasm"
@@ -22,6 +25,12 @@ const gestureRecognizer = await GestureRecognizer.createFromOptions(vision, {
 
 // Get the webcam video element
 const video = document.getElementById("webcam");
+
+// Get the canvas element for drawing hand landmarks.
+const canvas = document.getElementById("output-canvas");
+
+// Get the 2D drawing context of the canvas
+const ctx = canvas.getContext("2d");
 
 // Access webcam
 video.srcObject = await navigator.mediaDevices.getUserMedia({
@@ -48,12 +57,15 @@ function renderLoop() {
             performance.now() // Current timestamp in milliseconds
         );
 
+        // Update hand landmark visualization.
+        updateHandLandmarks(ctx, video, canvas, result);
+
         // console.log(result.gestures, result.landmarks);
 
         // Gesture prediction for the first hand
         const prediction = result.gestures[0]?.[0];
         // Extract the predicted gesture category and its confidence score 
-        const gesture = prediction?.categoryName;
+        const gesture = prediction?.categoryName.replaceAll("_", " ");
         const confidence = prediction? (prediction.score * 100).toFixed(1) + "%" : "--";
 
         // Display the detected gesture on the webpage 

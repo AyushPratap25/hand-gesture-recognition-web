@@ -4,17 +4,40 @@ body {
     text-align: center;
 }
 
-
-video {
+/* Webcam video */
+#webcam {
+    display: block;
     width: 540px;
     height: 405px;
     max-width: 100%;
     aspect-ratio: 4 / 3;
-    background: black;
-    border-radius: 50px;
+    
+    background: #111827;
+    border-radius: 18px;
     object-fit: cover; /* Ensures the video fills the container; may crop some edges if aspect ratios differ. */
+
+    /* Subtle border and depth */
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
 }
 
+/* Keeps the video and canvas aligned */
+.camera-container {
+    position: relative;
+    width: 540px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* Transparent canvas positioned over the webcam */
+#output-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
 
 /* Results section */
 .results {
@@ -27,12 +50,22 @@ video {
 }
 
 /* Result headings */
-.results h3 {
+/* .results h3 {
     font-size: 14px;
     margin-bottom: 2px;
     font-weight:lighter;
     color: #444444;
+} */
+
+/* Detected gesture heading */
+.results h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+    font-weight: 400;
+    color: #888888;
+    letter-spacing: 0.3px;
 }
+
 
 /* Gesture and confidence values */
 .results p {
@@ -41,11 +74,15 @@ video {
     margin: 0;
 }
 
+/* Gesture prediction */
 #gesture-result {
-    color: darkblue;
+    font-size: 26px;
+    font-weight: 600;
+    color: #2563EB;
+    margin: 0;
 }
 
-/* Confidence specifically */
+/* Confidence result */
 #confidence-result {
     font-size: 14px;
     font-weight: 500;

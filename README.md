@@ -6,6 +6,13 @@ A browser-based hand gesture recognition project built with
 The application uses your webcam to recognise hand gestures in real time
 and displays the predicted gesture along with its confidence score.
 
+## Live Demo
+
+**[Try Hand Gesture Recognition](https://ayushpratap25.github.io/hand-gesture-recognition-web/)**
+
+<!-- ## Live Demo
+🔗 **Live Website:** [Hand Gesture Recognition](https://ayushpratap25.github.io/hand-gesture-recognition-web/) -->
+
 ## Preview
 
 ![Hand Gesture Recognition application

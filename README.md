@@ -242,8 +242,13 @@ npm run preview
 -   [Vite Documentation](https://vite.dev/)
 -   [Node.js](https://nodejs.org/)
 
-## License
+## Usage
 
-No license is currently specified. If you want others to reuse, modify,
-or distribute this project, consider adding an appropriate `LICENSE`
-file.
+Feel free to explore the project and use it as a reference while learning or working on something of your own. If you find it useful, I'd appreciate a mention or a link back to this repository!
+
+I've also tried to add comments wherever possible to make the code easier to follow and understand.
+
+## Acknowledgements
+
+- [Google MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/vision/gesture_recognizer) for the Gesture Recognizer technology.
+- [MediaPipe Tasks Vision](https://www.npmjs.com/package/@mediapipe/tasks-vision) for the JavaScript package.

@@ -11,9 +11,9 @@ body {
     height: 405px;
     max-width: 100%;
     aspect-ratio: 4 / 3;
-    
+
     background: #111827;
-    border-radius: 18px;
+    border-radius: 50px;
     object-fit: cover; /* Ensures the video fills the container; may crop some edges if aspect ratios differ. */
 
     /* Subtle border and depth */

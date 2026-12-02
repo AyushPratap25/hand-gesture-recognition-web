@@ -42,8 +42,11 @@ hand.
 
 ## Project Structure
 
-``` text
-web-gesture-detection/
+```text
+hand-gesture-recognition-web/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
 ├── public/
 │   └── models/
 │       └── gesture_recognizer.task
@@ -53,16 +56,19 @@ web-gesture-detection/
 │   │   └── supported-gestures.webp
 │   ├── main.js
 │   └── style.css
+├── .gitignore
 ├── index.html
 ├── package.json
 ├── package-lock.json
+├── vite.config.js
 └── README.md
 ```
 
 The `gesture_recognizer.task` model is required by the application.
 Place it at `public/models/gesture_recognizer.task`. Vite serves files
-in the `public` directory from the site root, so the JavaScript loads it
-using `/models/gesture_recognizer.task`.
+in the `public` directory from the site root. In `src/main.js`, the model
+path uses `import.meta.env.BASE_URL` so it works both during local
+development and when deployed to GitHub Pages.
 
 ## Run the Project Locally
 
@@ -167,7 +173,7 @@ The following settings are configured in `src/main.js`:
 
 | Setting | Value | Description |
 |---|---|---|
-| `modelAssetPath` | `/models/gesture_recognizer.task` | Path to the gesture recognition model |
+| `modelAssetPath` | `${import.meta.env.BASE_URL}models/gesture_recognizer.task` | Model path for local development and GitHub Pages |
 | `delegate` | `GPU` | Requests GPU-based processing |
 | `runningMode` | `VIDEO` | Enables recognition on video frames |
 | `numHands` | `2` | Allows detection of up to two hands |

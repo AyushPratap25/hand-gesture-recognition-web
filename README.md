@@ -189,32 +189,6 @@ The WASM files are currently loaded from the MediaPipe Tasks Vision
 `1.2.3` CDN path. If you change the package version, make sure the CDN
 WASM version is compatible.
 
-## Troubleshooting
-
-  ------------------------------------------------------------------------------
-  Problem                             What to check
-  ----------------------------------- ------------------------------------------
-  Webcam does not start               Check browser camera permissions and make
-                                      sure another application is not using the
-                                      camera.
-
-  Gesture recognizer fails to load    Confirm that `gesture_recognizer.task`
-                                      exists at
-                                      `public/models/gesture_recognizer.task`.
-
-  MediaPipe package cannot be found   Run `npm install` from the project
-                                      directory.
-
-  `npm run dev` does not work         Check that you are in the project
-                                      directory and that `package.json` contains
-                                      a `dev` script.
-
-  GPU initialisation fails            The current code requests the GPU
-                                      delegate. GPU support depends on the
-                                      browser and device; using the CPU delegate
-                                      may be necessary on unsupported systems.
-  ------------------------------------------------------------------------------
-
 ## Production Build
 
 To create an optimised production build, run:

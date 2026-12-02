@@ -7,9 +7,12 @@ body {
 
 video {
     width: 540px;
+    height: 405px;
     max-width: 100%;
+    aspect-ratio: 4 / 3;
     background: black;
     border-radius: 50px;
+    object-fit: cover; /* Ensures the video fills the container; may crop some edges if aspect ratios differ. */
 }
 
 
